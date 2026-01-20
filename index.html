@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Book Budaya Tradisional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+        body { font-family: 'Poppins', sans-serif; }
+        .pattern-dots {
+            background-image: radial-gradient(circle, rgba(139, 92, 246, 0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white/80 backdrop-blur-md shadow-lg fixed w-full z-50 border-b border-purple-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-purple-600 to-indigo-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-book-open text-white text-lg"></i>
+                    </div>
+                    <span class="text-2xl font-bold gradient-text">EduKultura</span>
+                </div>
+                <div class="hidden md:flex space-x-10">
+                    <a href="#home" class="text-gray-700 hover:text-purple-600 font-medium transition">Beranda</a>
+                    <a href="#produk" class="text-gray-700 hover:text-purple-600 font-medium transition">Produk</a>
+                    <a href="#tentang" class="text-gray-700 hover:text-purple-600 font-medium transition">Tentang</a>
+                </div>
+                <button id="mobileMenuBtn" class="md:hidden text-gray-700 text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-purple-100">
+            <a href="#home" class="block px-6 py-4 text-gray-700 hover:bg-purple-50 font-medium">Beranda</a>
+            <a href="#produk" class="block px-6 py-4 text-gray-700 hover:bg-purple-50 font-medium">Produk</a>
+            <a href="#tentang" class="block px-6 py-4 text-gray-700 hover:bg-purple-50 font-medium">Tentang</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-24 px-4 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-purple-100 via-indigo-50 to-pink-50 pattern-dots"></div>
+        <div class="absolute top-20 right-10 w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse"></div>
+        <div class="absolute bottom-20 left-10 w-72 h-72 bg-indigo-300 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse" style="animation-delay: 2s;"></div>
+        
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Text Content -->
+                <div>
+                    <div class="inline-block bg-purple-100 text-purple-700 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                        <i class="fas fa-sparkles mr-2"></i>E-Book Edukasi Terbaru
+                    </div>
+                    <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900 mb-6 leading-tight">
+                        Jelajahi<br/>
+                        <span class="gradient-text">Budaya Tradisional</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Temukan bagaimana warisan budaya Indonesia tetap relevan dan bermakna di tengah dinamika era modern
+                    </p>
+                    <a href="#produk" class="inline-block btn-primary text-white px-10 py-5 rounded-2xl font-bold text-lg shadow-xl">
+                        Lihat Produk
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Book Mockup -->
+                <div class="relative">
+    <!-- Background layer -->
+    <div class="absolute inset-0 bg-gradient-to-br from-purple-400 to-indigo-500 rounded-3xl transform rotate-6 opacity-20"></div>
+
+ <div class="relative bg-white p-6 rounded-3xl shadow-2xl transform hover:rotate-2 transition duration-500 max-w-sm mx-auto">
+    <img
+        src="assets/img/1.png"
+        alt="Cover E-Book Budaya Tradisional di Era Modern"
+        class="w-full h-auto rounded-2xl shadow-xl object-cover"
+    />
+
+    <div class="absolute -bottom-4 -right-4 bg-yellow-400 text-gray-900 px-6 py-3 rounded-full font-bold shadow-lg">
+        <i class="fas fa-star text-yellow-600 mr-1"></i> Terbaru
+    </div>
+</div>
+
+</div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Section -->
+    <section id="produk" class="py-24 px-4 bg-white relative">
+        <div class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-purple-300 to-transparent"></div>
+        
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold text-gray-900 mb-4">
+                    Produk <span class="gradient-text">E-Book</span>
+                </h2>
+                <p class="text-xl text-gray-600">Konten edukasi berkualitas untuk generasi masa depan</p>
+            </div>
+            
+<div class="max-w-5xl mx-auto">
+    <div class="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-3xl shadow-2xl overflow-hidden card-hover">
+        <div class="grid md:grid-cols-2 gap-0">
+
+            <!-- Book Visual -->
+            <div class="bg-gradient-to-br from-purple-600 to-indigo-700 p-12 flex items-center justify-center relative">
+                <div class="absolute inset-0 pattern-dots opacity-10"></div>
+
+                <div class="relative bg-white/10 backdrop-blur-sm p-6 rounded-2xl shadow-2xl border border-white/20 max-w-xs w-full">
+                    <div class="bg-white rounded-xl p-4 shadow-xl aspect-[3/4]">
+                        <img
+                            src="assets/img/1.png"
+                            alt="Cover E-Book Budaya Tradisional di Era Modern"
+                            class="w-full h-full object-cover rounded-lg"
+                        />
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book Info -->
+            <div class="p-10 md:p-12">
+                <div class="bg-purple-600 text-white inline-block px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                    <i class="fas fa-certificate mr-2"></i>E-Book Premium
+                </div>
+                
+                <h3 class="text-3xl font-bold text-gray-900 mb-6 leading-tight">
+                    Budaya Tradisional di Era Modern: Bertahan atau Berubah?
+                </h3>
+                
+                <p class="text-gray-700 mb-8 leading-relaxed text-lg">
+                    E-book ini membahas bagaimana budaya tradisional beradaptasi di tengah perkembangan zaman,
+                    tetap mempertahankan nilai aslinya sambil berkolaborasi dengan pengaruh modern dan arus globalisasi.
+                </p>
+                
+                <div class="bg-white rounded-2xl p-6 mb-8 shadow-md border border-purple-100">
+                    <div class="flex items-center space-x-3">
+                        <div class="bg-purple-100 w-12 h-12 rounded-xl flex items-center justify-center">
+                            <i class="fas fa-store text-purple-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500 font-medium">Tersedia di</p>
+                            <p class="text-gray-900 font-bold text-lg">Platform Lynk</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a
+                    href="https://lynk.id/rizki_dendy/k8v22levr8oq"
+                    target="_blank"
+                    class="block text-center btn-primary text-white px-8 py-5 rounded-2xl font-bold text-lg shadow-xl"
+                >
+                    <i class="fas fa-shopping-cart mr-2"></i>Beli / Lihat Produk
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="tentang" class="py-24 px-4 bg-gradient-to-br from-gray-50 to-purple-50 relative">
+        <div class="absolute inset-0 pattern-dots opacity-30"></div>
+        
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold text-gray-900 mb-4">
+                    Tentang <span class="gradient-text">E-Book</span>
+                </h2>
+                <p class="text-xl text-gray-600">Misi kami dalam melestarikan budaya</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Visual Side -->
+                <div class="relative">
+                    <div class="bg-white rounded-3xl shadow-2xl p-10 card-hover">
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="bg-gradient-to-br from-purple-100 to-indigo-100 rounded-2xl p-8 text-center">
+                                <i class="fas fa-lightbulb text-4xl text-purple-600 mb-3"></i>
+                                <p class="font-bold text-gray-900">Inovatif</p>
+                            </div>
+                            <div class="bg-gradient-to-br from-pink-100 to-purple-100 rounded-2xl p-8 text-center">
+                                <i class="fas fa-heart text-4xl text-pink-600 mb-3"></i>
+                                <p class="font-bold text-gray-900">Bermakna</p>
+                            </div>
+                            <div class="bg-gradient-to-br from-indigo-100 to-purple-100 rounded-2xl p-8 text-center">
+                                <i class="fas fa-globe text-4xl text-indigo-600 mb-3"></i>
+                                <p class="font-bold text-gray-900">Relevan</p>
+                            </div>
+                            <div class="bg-gradient-to-br from-yellow-100 to-orange-100 rounded-2xl p-8 text-center">
+                                <i class="fas fa-book text-4xl text-orange-600 mb-3"></i>
+                                <p class="font-bold text-gray-900">Edukatif</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text Side -->
+                <div>
+                    <div class="bg-white rounded-3xl shadow-xl p-10 border border-purple-100">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Mengapa E-Book Ini?</h3>
+                        <p class="text-gray-700 leading-relaxed text-lg mb-6">
+                            E-book edukasi ini hadir dengan tujuan memperkenalkan dan melestarikan kekayaan budaya tradisional Indonesia kepada generasi muda.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-lg">
+                            Dengan pendekatan modern dan konten yang relevan, kami berupaya menjaga agar nilai-nilai budaya tetap hidup dan bermakna di tengah dinamika globalisasi dan perkembangan teknologi.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-24 px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-5xl font-bold text-gray-900 mb-4">
+                    <span class="gradient-text">Hubungi Saya</span>
+                </h2>
+                <p class="text-xl text-gray-600">Mari terhubung dan berbagi inspirasi</p>
+            </div>
+            
+            <div class="bg-gradient-to-br from-purple-600 via-indigo-600 to-purple-700 rounded-3xl shadow-2xl overflow-hidden card-hover">
+                <div class="p-12 text-center text-white relative">
+                    <div class="absolute inset-0 pattern-dots opacity-10"></div>
+                    <div class="relative z-10">
+                        <div class="w-20 h-20 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center mx-auto mb-6 border border-white/30">
+                            <i class="fas fa-book-open text-4xl"></i>
+                        </div>
+                        <h3 class="text-3xl font-bold mb-3">EduKultura</h3>
+                        <p class="text-xl opacity-90 max-w-2xl mx-auto leading-relaxed mb-8">
+                            Menyediakan konten edukasi berkualitas untuk melestarikan dan memperkenalkan budaya tradisional kepada generasi muda Indonesia
+                        </p>
+                        
+                        <div class="flex justify-center space-x-6">
+                            <a href="https://www.instagram.com/rizkiandika_747?igsh=MThzYjdxZWg2Nzkxbw==" class="bg-white/20 backdrop-blur-sm w-16 h-16 rounded-2xl flex items-center justify-center hover:bg-white/30 transition border border-white/30 card-hover">
+                                <i class="fab fa-instagram text-3xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative bg-gray-900 text-white py-12 px-4">
+        <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-purple-600 via-indigo-600 to-purple-600"></div>
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="flex items-center justify-center space-x-3 mb-6">
+                <div class="w-10 h-10 bg-gradient-to-br from-purple-600 to-indigo-600 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-book-open text-lg"></i>
+                </div>
+                <span class="text-2xl font-bold">EduKultura</span>
+            </div>
+            <p class="text-gray-400 text-lg">
+                &copy; 2025 EduKultura. Semua hak cipta dilindungi.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Parallax effect on scroll
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const parallaxElements = document.querySelectorAll('.pattern-dots');
+            parallaxElements.forEach(el => {
+                el.style.transform = `translateY(${scrolled * 0.1}px)`;
+            });
+        });
+    </script>
+</body>
+</html>
